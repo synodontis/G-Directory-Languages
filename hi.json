@@ -49,7 +49,9 @@
     "back": "पीछे",
     "forward": "आगे",
     "upTitle": "एक फ़ोल्डर ऊपर जाएँ (Backspace)",
-    "editPathTitle": "पथ संपादित करने के लिए डबल-क्लिक करें"
+    "editPathTitle": "पथ संपादित करने के लिए डबल-क्लिक करें",
+    "switchToGrid": "ग्रिड दृश्य पर स्विच करें",
+    "switchToList": "सूची दृश्य पर स्विच करें"
   },
   "fileList": {
     "colName": "नाम",
@@ -129,6 +131,28 @@
     "noPreviewZip": "संग्रह (archive) के अंदर की फ़ाइलों का पूर्वावलोकन अभी उपलब्ध नहीं है — पहले इसे बाहर कॉपी करें।",
     "noPreviewExt": ".{{ext}} फ़ाइलों के लिए कोई पूर्वावलोकन उपलब्ध नहीं है।"
   },
+  "previewPane": {
+    "empty": "पूर्वावलोकन के लिए एक फ़ाइल चुनें",
+    "folderHint": "फ़ोल्डरों का कोई पूर्वावलोकन नहीं होता — अंदर की सामग्री देखने के लिए इसे खोलें।"
+  },
+  "search": {
+    "title": "फ़ाइलें खोजें",
+    "root": "यहाँ खोजें",
+    "rootPlaceholder": "खोजने के लिए फ़ोल्डर",
+    "browse": "ब्राउज़ करें...",
+    "query": "नाम में शामिल है",
+    "queryPlaceholder": "फ़ाइल या फ़ोल्डर नाम का एक हिस्सा (* और ? समर्थित हैं)",
+    "extensions": "एक्सटेंशन",
+    "extensionsPlaceholder": "jpg, png, mp4",
+    "matchContent": "फ़ाइल की सामग्री में भी खोजें",
+    "start": "खोजें",
+    "cancel": "खोज रद्द करें",
+    "scanning": "{{scanned}} स्कैन किए गए · {{matched}} मेल",
+    "summary": "{{matched}} मेल · {{scanned}} फ़ाइलें स्कैन की गईं",
+    "cancelledSummary": "{{matched}} मेल · {{scanned}} फ़ाइलें स्कैन की गईं (रद्द)",
+    "noMatches": "कोई मेल नहीं मिला।",
+    "reveal": "जाएँ"
+  },
   "duplicates": {
     "addFolder": "+ फ़ोल्डर जोड़ें",
     "noFolders": "अभी तक कोई फ़ोल्डर चयनित नहीं है।",
@@ -203,6 +227,8 @@
     "newTab": "नया टैब",
     "closeTab": "टैब बंद करें",
     "toggleSidebar": "साइडबार टॉगल करें",
+    "toggleGridView": "ग्रिड दृश्य टॉगल करें",
+    "togglePreviewPane": "पूर्वावलोकन पैनल टॉगल करें",
     "refresh": "रीफ़्रेश करें",
     "undo": "पूर्ववत करें",
     "selectAll": "सभी चुनें",

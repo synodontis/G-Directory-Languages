@@ -49,7 +49,9 @@
     "back": "后退",
     "forward": "前进",
     "upTitle": "上移一级文件夹（Backspace）",
-    "editPathTitle": "双击以编辑路径"
+    "editPathTitle": "双击以编辑路径",
+    "switchToGrid": "切换到网格视图",
+    "switchToList": "切换到列表视图"
   },
   "fileList": {
     "colName": "名称",
@@ -129,6 +131,28 @@
     "noPreviewZip": "暂不支持预览压缩包内的文件——请先将其复制出来。",
     "noPreviewExt": "不支持预览 .{{ext}} 文件。"
   },
+  "previewPane": {
+    "empty": "选择一个文件以在此预览",
+    "folderHint": "文件夹没有预览——打开它以查看内容。"
+  },
+  "search": {
+    "title": "查找文件",
+    "root": "搜索范围",
+    "rootPlaceholder": "要搜索的文件夹",
+    "browse": "浏览...",
+    "query": "名称包含",
+    "queryPlaceholder": "文件或文件夹名称的一部分（支持 * 和 ?）",
+    "extensions": "扩展名",
+    "extensionsPlaceholder": "jpg, png, mp4",
+    "matchContent": "同时搜索文件内容",
+    "start": "搜索",
+    "cancel": "取消搜索",
+    "scanning": "已扫描 {{scanned}} · {{matched}} 个匹配项",
+    "summary": "{{matched}} 个匹配项 · 已扫描 {{scanned}} 个文件",
+    "cancelledSummary": "{{matched}} 个匹配项 · 已扫描 {{scanned}} 个文件（已取消）",
+    "noMatches": "未找到匹配项。",
+    "reveal": "前往"
+  },
   "duplicates": {
     "addFolder": "+ 添加文件夹",
     "noFolders": "尚未选择文件夹。",
@@ -203,6 +227,8 @@
     "newTab": "新建标签页",
     "closeTab": "关闭标签页",
     "toggleSidebar": "切换侧边栏",
+    "toggleGridView": "切换网格视图",
+    "togglePreviewPane": "切换预览面板",
     "refresh": "刷新",
     "undo": "撤销",
     "selectAll": "全选",

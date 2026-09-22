@@ -49,7 +49,9 @@
     "back": "Atrás",
     "forward": "Adelante",
     "upTitle": "Subir una carpeta (Retroceso)",
-    "editPathTitle": "Doble clic para editar la ruta"
+    "editPathTitle": "Doble clic para editar la ruta",
+    "switchToGrid": "Cambiar a vista de cuadrícula",
+    "switchToList": "Cambiar a vista de lista"
   },
   "fileList": {
     "colName": "Nombre",
@@ -129,6 +131,28 @@
     "noPreviewZip": "La vista previa aún no está disponible para archivos dentro de un archivo comprimido; cópialo primero.",
     "noPreviewExt": "No hay vista previa disponible para archivos .{{ext}}."
   },
+  "previewPane": {
+    "empty": "Selecciona un archivo para verlo aquí",
+    "folderHint": "Las carpetas no tienen vista previa — ábrela para ver su contenido."
+  },
+  "search": {
+    "title": "Buscar archivos",
+    "root": "Buscar en",
+    "rootPlaceholder": "Carpeta donde buscar",
+    "browse": "Explorar...",
+    "query": "El nombre contiene",
+    "queryPlaceholder": "parte de un nombre de archivo o carpeta (admite * y ?)",
+    "extensions": "Extensiones",
+    "extensionsPlaceholder": "jpg, png, mp4",
+    "matchContent": "Buscar también dentro del contenido de los archivos",
+    "start": "Buscar",
+    "cancel": "Cancelar búsqueda",
+    "scanning": "{{scanned}} analizados · {{matched}} coincidencias",
+    "summary": "{{matched}} coincidencias · {{scanned}} archivos analizados",
+    "cancelledSummary": "{{matched}} coincidencias · {{scanned}} archivos analizados (cancelado)",
+    "noMatches": "No se encontraron coincidencias.",
+    "reveal": "Ir"
+  },
   "duplicates": {
     "addFolder": "+ Agregar carpeta",
     "noFolders": "Aún no se han seleccionado carpetas.",
@@ -203,6 +227,8 @@
     "newTab": "Nueva pestaña",
     "closeTab": "Cerrar pestaña",
     "toggleSidebar": "Alternar barra lateral",
+    "toggleGridView": "Alternar vista de cuadrícula",
+    "togglePreviewPane": "Alternar panel de vista previa",
     "refresh": "Actualizar",
     "undo": "Deshacer",
     "selectAll": "Seleccionar todo",
