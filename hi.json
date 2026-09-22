@@ -27,6 +27,7 @@
   },
   "sidebar": {
     "duplicateFinder": "🧹 डुप्लिकेट फ़ाइल खोजक",
+    "recycleBin": "🗑️ रीसायकल बिन",
     "quickAccess": "त्वरित पहुँच",
     "manageQuickAccess": "त्वरित पहुँच प्रबंधित करें",
     "morePinned_one": "{{count}} और उपलब्ध — पिन करने के लिए ⚙ पर क्लिक करें",
@@ -58,7 +59,7 @@
     "colSize": "आकार",
     "colType": "प्रकार",
     "colModified": "संशोधित",
-    "filterPlaceholder": "फ़िल्टर करें...",
+    "filterPlaceholder": "फ़िल्टर करें... (*.jpg, >10MB, newer:7d)",
     "noMatches": "कोई मेल नहीं मिला",
     "emptyFolder": "खाली फ़ोल्डर",
     "folder": "फ़ोल्डर",
@@ -81,7 +82,8 @@
     "menuPaste": "पेस्ट करें",
     "menuExportListing": "फ़ोल्डर सूची निर्यात करें...",
     "menuBatchRename": "बैच रीनेम...",
-    "menuChecksum": "चेकसम..."
+    "menuChecksum": "चेकसम...",
+    "menuCompressToZip": ".zip में संपीड़ित करें..."
   },
   "batchRename": {
     "title_one": "बैच रीनेम ({{count}} आइटम)",
@@ -152,6 +154,22 @@
     "cancelledSummary": "{{matched}} मेल · {{scanned}} फ़ाइलें स्कैन की गईं (रद्द)",
     "noMatches": "कोई मेल नहीं मिला।",
     "reveal": "जाएँ"
+  },
+  "recycleBin": {
+    "loading": "लोड हो रहा है…",
+    "itemCount_one": "{{count}} आइटम",
+    "itemCount_other": "{{count}} आइटम",
+    "refresh": "रीफ़्रेश करें",
+    "emptyAll": "रीसायकल बिन खाली करें",
+    "empty": "रीसायकल बिन खाली है।",
+    "colName": "नाम",
+    "colOriginalLocation": "मूल स्थान",
+    "colDateDeleted": "हटाने की तारीख",
+    "colSize": "आकार",
+    "restore": "पुनर्स्थापित करें",
+    "deleteForever": "स्थायी रूप से हटाएँ",
+    "confirmDeleteOne": "{{name}} को स्थायी रूप से हटाएँ? इसे पूर्ववत नहीं किया जा सकता।",
+    "confirmEmpty": "रीसायकल बिन के सभी {{count}} आइटम को स्थायी रूप से हटाएँ? इसे पूर्ववत नहीं किया जा सकता।"
   },
   "duplicates": {
     "addFolder": "+ फ़ोल्डर जोड़ें",

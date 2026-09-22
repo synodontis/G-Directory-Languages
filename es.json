@@ -27,6 +27,7 @@
   },
   "sidebar": {
     "duplicateFinder": "🧹 Buscador de duplicados",
+    "recycleBin": "🗑️ Papelera de reciclaje",
     "quickAccess": "Acceso rápido",
     "manageQuickAccess": "Administrar acceso rápido",
     "morePinned_one": "{{count}} más disponible — haz clic en ⚙ para fijarlo",
@@ -58,7 +59,7 @@
     "colSize": "Tamaño",
     "colType": "Tipo",
     "colModified": "Modificado",
-    "filterPlaceholder": "Filtrar...",
+    "filterPlaceholder": "Filtrar... (*.jpg, >10MB, newer:7d)",
     "noMatches": "Sin coincidencias",
     "emptyFolder": "Carpeta vacía",
     "folder": "Carpeta",
@@ -81,7 +82,8 @@
     "menuPaste": "Pegar",
     "menuExportListing": "Exportar listado de carpeta...",
     "menuBatchRename": "Cambiar nombre por lotes...",
-    "menuChecksum": "Suma de comprobación..."
+    "menuChecksum": "Suma de comprobación...",
+    "menuCompressToZip": "Comprimir a .zip..."
   },
   "batchRename": {
     "title_one": "Cambiar nombre por lotes ({{count}} elemento)",
@@ -152,6 +154,22 @@
     "cancelledSummary": "{{matched}} coincidencias · {{scanned}} archivos analizados (cancelado)",
     "noMatches": "No se encontraron coincidencias.",
     "reveal": "Ir"
+  },
+  "recycleBin": {
+    "loading": "Cargando…",
+    "itemCount_one": "{{count}} elemento",
+    "itemCount_other": "{{count}} elementos",
+    "refresh": "Actualizar",
+    "emptyAll": "Vaciar papelera de reciclaje",
+    "empty": "La papelera de reciclaje está vacía.",
+    "colName": "Nombre",
+    "colOriginalLocation": "Ubicación original",
+    "colDateDeleted": "Fecha de eliminación",
+    "colSize": "Tamaño",
+    "restore": "Restaurar",
+    "deleteForever": "Eliminar definitivamente",
+    "confirmDeleteOne": "¿Eliminar definitivamente {{name}}? Esta acción no se puede deshacer.",
+    "confirmEmpty": "¿Eliminar definitivamente los {{count}} elementos de la papelera de reciclaje? Esta acción no se puede deshacer."
   },
   "duplicates": {
     "addFolder": "+ Agregar carpeta",

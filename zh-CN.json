@@ -27,6 +27,7 @@
   },
   "sidebar": {
     "duplicateFinder": "🧹 重复文件查找器",
+    "recycleBin": "🗑️ 回收站",
     "quickAccess": "快速访问",
     "manageQuickAccess": "管理快速访问",
     "morePinned_one": "还有 {{count}} 项可用 — 点击 ⚙ 固定",
@@ -58,7 +59,7 @@
     "colSize": "大小",
     "colType": "类型",
     "colModified": "修改日期",
-    "filterPlaceholder": "筛选...",
+    "filterPlaceholder": "筛选... (*.jpg, >10MB, newer:7d)",
     "noMatches": "无匹配项",
     "emptyFolder": "空文件夹",
     "folder": "文件夹",
@@ -81,7 +82,8 @@
     "menuPaste": "粘贴",
     "menuExportListing": "导出目录列表...",
     "menuBatchRename": "批量重命名...",
-    "menuChecksum": "校验和..."
+    "menuChecksum": "校验和...",
+    "menuCompressToZip": "压缩为 .zip..."
   },
   "batchRename": {
     "title_one": "批量重命名（{{count}} 项）",
@@ -152,6 +154,22 @@
     "cancelledSummary": "{{matched}} 个匹配项 · 已扫描 {{scanned}} 个文件（已取消）",
     "noMatches": "未找到匹配项。",
     "reveal": "前往"
+  },
+  "recycleBin": {
+    "loading": "加载中…",
+    "itemCount_one": "{{count}} 项",
+    "itemCount_other": "{{count}} 项",
+    "refresh": "刷新",
+    "emptyAll": "清空回收站",
+    "empty": "回收站是空的。",
+    "colName": "名称",
+    "colOriginalLocation": "原始位置",
+    "colDateDeleted": "删除日期",
+    "colSize": "大小",
+    "restore": "还原",
+    "deleteForever": "永久删除",
+    "confirmDeleteOne": "永久删除 {{name}}？此操作无法撤销。",
+    "confirmEmpty": "永久删除回收站中的全部 {{count}} 项？此操作无法撤销。"
   },
   "duplicates": {
     "addFolder": "+ 添加文件夹",
