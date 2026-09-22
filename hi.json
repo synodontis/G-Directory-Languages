@@ -28,6 +28,7 @@
   "sidebar": {
     "duplicateFinder": "🧹 डुप्लिकेट फ़ाइल खोजक",
     "recycleBin": "🗑️ रीसायकल बिन",
+    "folderSync": "🔃 फ़ोल्डर सिंक",
     "quickAccess": "त्वरित पहुँच",
     "manageQuickAccess": "त्वरित पहुँच प्रबंधित करें",
     "morePinned_one": "{{count}} और उपलब्ध — पिन करने के लिए ⚙ पर क्लिक करें",
@@ -171,6 +172,43 @@
     "confirmDeleteOne": "{{name}} को स्थायी रूप से हटाएँ? इसे पूर्ववत नहीं किया जा सकता।",
     "confirmEmpty": "रीसायकल बिन के सभी {{count}} आइटम को स्थायी रूप से हटाएँ? इसे पूर्ववत नहीं किया जा सकता।"
   },
+  "sync": {
+    "title": "फ़ोल्डर सिंक",
+    "folderA": "फ़ोल्डर A",
+    "folderB": "फ़ोल्डर B",
+    "folderPlaceholder": "फ़ोल्डर पथ",
+    "browse": "ब्राउज़ करें...",
+    "swap": "A और B बदलें",
+    "oneWay": "एकतरफ़ा (A → B)",
+    "twoWay": "द्विदिश मर्ज",
+    "oneWayHint": "B को A के समान बनाता है — A से नई/बदली गई फ़ाइलें कॉपी करता है, और B में जो A में नहीं है उसे रीसायकल बिन में भेज देता है।",
+    "twoWayHint": "जो एक तरफ़ नहीं है उसे दूसरी तरफ़ कॉपी करता है, और जब कोई फ़ाइल दोनों तरफ़ अलग-अलग हो, तो हाल ही में संशोधित प्रतिलिपि जीतती है। कभी कुछ हटाता नहीं है।",
+    "compare": "तुलना करें",
+    "comparing": "तुलना हो रही है…",
+    "runSync": "सिंक चलाएँ",
+    "cancel": "रद्द करें",
+    "progress": "{{total}} में से {{done}}",
+    "inSync": "ये फ़ोल्डर पहले से सिंक में हैं — करने के लिए कुछ नहीं।",
+    "planSummary": "A→B कॉपी करने के लिए {{copyAtoB}} · B→A कॉपी करने के लिए {{copyBtoA}} · B से हटाने के लिए {{deleteFromB}}",
+    "confirmSummary": "{{copyAtoB}} फ़ाइल(ें) A→B कॉपी करें, {{copyBtoA}} फ़ाइल(ें) B→A कॉपी करें, और B की {{deleteFromB}} फ़ाइल(ें) रीसायकल बिन में भेजें?",
+    "actionCopyAtoB": "कॉपी A→B",
+    "actionCopyBtoA": "कॉपी B→A",
+    "actionDeleteFromB": "B से हटाएँ",
+    "andMore": "…और {{count}} और",
+    "resultDone": "पूर्ण — {{done}} फ़ाइल(ें) सिंक की गईं।",
+    "resultCancelled": "{{done}} फ़ाइल(ों) के बाद रद्द किया गया।",
+    "resultError": "सिंक विफल: {{error}}"
+  },
+  "workspaces": {
+    "title": "वर्कस्पेस",
+    "empty": "अभी तक कोई सहेजा गया वर्कस्पेस नहीं है",
+    "saveCurrent": "वर्तमान को वर्कस्पेस के रूप में सहेजें...",
+    "namePlaceholder": "वर्कस्पेस का नाम",
+    "save": "सहेजें",
+    "delete": "वर्कस्पेस हटाएँ",
+    "paneSummary_one": "{{count}} पैनल",
+    "paneSummary_other": "{{count}} पैनल"
+  },
   "duplicates": {
     "addFolder": "+ फ़ोल्डर जोड़ें",
     "noFolders": "अभी तक कोई फ़ोल्डर चयनित नहीं है।",
@@ -261,7 +299,8 @@
     "panesPrefix": "पैनल: {{label}}",
     "layoutPrefix": "लेआउट: {{label}}",
     "themePrefix": "थीम: {{label}}",
-    "languagePrefix": "भाषा: {{label}}"
+    "languagePrefix": "भाषा: {{label}}",
+    "workspacePrefix": "वर्कस्पेस: {{label}}"
   },
   "setup": {
     "languageTitle": "अपनी भाषा चुनें",

@@ -28,6 +28,7 @@
   "sidebar": {
     "duplicateFinder": "🧹 Buscador de duplicados",
     "recycleBin": "🗑️ Papelera de reciclaje",
+    "folderSync": "🔃 Sincronización de carpetas",
     "quickAccess": "Acceso rápido",
     "manageQuickAccess": "Administrar acceso rápido",
     "morePinned_one": "{{count}} más disponible — haz clic en ⚙ para fijarlo",
@@ -171,6 +172,43 @@
     "confirmDeleteOne": "¿Eliminar definitivamente {{name}}? Esta acción no se puede deshacer.",
     "confirmEmpty": "¿Eliminar definitivamente los {{count}} elementos de la papelera de reciclaje? Esta acción no se puede deshacer."
   },
+  "sync": {
+    "title": "Sincronización de carpetas",
+    "folderA": "Carpeta A",
+    "folderB": "Carpeta B",
+    "folderPlaceholder": "Ruta de la carpeta",
+    "browse": "Explorar...",
+    "swap": "Intercambiar A y B",
+    "oneWay": "Un sentido (A → B)",
+    "twoWay": "Fusión bidireccional",
+    "oneWayHint": "Hace que B sea idéntica a A: copia los archivos nuevos o modificados desde A, y envía a la papelera de reciclaje todo lo que esté en B pero no en A.",
+    "twoWayHint": "Copia lo que falta en un lado hacia el otro, y cuando un archivo existe en ambos lados con contenido diferente, gana el modificado más recientemente. Nunca elimina nada.",
+    "compare": "Comparar",
+    "comparing": "Comparando…",
+    "runSync": "Ejecutar sincronización",
+    "cancel": "Cancelar",
+    "progress": "{{done}} de {{total}}",
+    "inSync": "Estas carpetas ya están sincronizadas — no hay nada que hacer.",
+    "planSummary": "{{copyAtoB}} para copiar A→B · {{copyBtoA}} para copiar B→A · {{deleteFromB}} para eliminar de B",
+    "confirmSummary": "¿Copiar {{copyAtoB}} archivo(s) A→B, copiar {{copyBtoA}} archivo(s) B→A, y enviar {{deleteFromB}} archivo(s) de B a la papelera de reciclaje?",
+    "actionCopyAtoB": "Copiar A→B",
+    "actionCopyBtoA": "Copiar B→A",
+    "actionDeleteFromB": "Eliminar de B",
+    "andMore": "…y {{count}} más",
+    "resultDone": "Listo — {{done}} archivo(s) sincronizado(s).",
+    "resultCancelled": "Cancelado después de {{done}} archivo(s).",
+    "resultError": "La sincronización falló: {{error}}"
+  },
+  "workspaces": {
+    "title": "Espacios de trabajo",
+    "empty": "Aún no hay espacios de trabajo guardados",
+    "saveCurrent": "Guardar el actual como espacio de trabajo...",
+    "namePlaceholder": "Nombre del espacio de trabajo",
+    "save": "Guardar",
+    "delete": "Eliminar espacio de trabajo",
+    "paneSummary_one": "{{count}} panel",
+    "paneSummary_other": "{{count}} paneles"
+  },
   "duplicates": {
     "addFolder": "+ Agregar carpeta",
     "noFolders": "Aún no se han seleccionado carpetas.",
@@ -261,7 +299,8 @@
     "panesPrefix": "Paneles: {{label}}",
     "layoutPrefix": "Diseño: {{label}}",
     "themePrefix": "Tema: {{label}}",
-    "languagePrefix": "Idioma: {{label}}"
+    "languagePrefix": "Idioma: {{label}}",
+    "workspacePrefix": "Espacio de trabajo: {{label}}"
   },
   "setup": {
     "languageTitle": "Elige tu idioma",

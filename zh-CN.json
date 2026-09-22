@@ -28,6 +28,7 @@
   "sidebar": {
     "duplicateFinder": "🧹 重复文件查找器",
     "recycleBin": "🗑️ 回收站",
+    "folderSync": "🔃 文件夹同步",
     "quickAccess": "快速访问",
     "manageQuickAccess": "管理快速访问",
     "morePinned_one": "还有 {{count}} 项可用 — 点击 ⚙ 固定",
@@ -171,6 +172,43 @@
     "confirmDeleteOne": "永久删除 {{name}}？此操作无法撤销。",
     "confirmEmpty": "永久删除回收站中的全部 {{count}} 项？此操作无法撤销。"
   },
+  "sync": {
+    "title": "文件夹同步",
+    "folderA": "文件夹 A",
+    "folderB": "文件夹 B",
+    "folderPlaceholder": "文件夹路径",
+    "browse": "浏览...",
+    "swap": "交换 A 和 B",
+    "oneWay": "单向（A → B）",
+    "twoWay": "双向合并",
+    "oneWayHint": "使 B 与 A 完全一致——从 A 复制新增或已更改的文件，并将 B 中 A 没有的内容发送到回收站。",
+    "twoWayHint": "将任一侧缺少的内容复制到另一侧；当同一文件在两侧内容不同时，以修改时间较新的为准。不会删除任何内容。",
+    "compare": "比较",
+    "comparing": "比较中…",
+    "runSync": "执行同步",
+    "cancel": "取消",
+    "progress": "{{done}} / {{total}}",
+    "inSync": "这两个文件夹已经同步——无需操作。",
+    "planSummary": "{{copyAtoB}} 项复制 A→B · {{copyBtoA}} 项复制 B→A · {{deleteFromB}} 项从 B 删除",
+    "confirmSummary": "将 {{copyAtoB}} 个文件复制 A→B，将 {{copyBtoA}} 个文件复制 B→A，并将 B 中的 {{deleteFromB}} 个文件发送到回收站？",
+    "actionCopyAtoB": "复制 A→B",
+    "actionCopyBtoA": "复制 B→A",
+    "actionDeleteFromB": "从 B 删除",
+    "andMore": "……还有 {{count}} 项",
+    "resultDone": "完成——已同步 {{done}} 个文件。",
+    "resultCancelled": "已在 {{done}} 个文件后取消。",
+    "resultError": "同步失败：{{error}}"
+  },
+  "workspaces": {
+    "title": "工作区",
+    "empty": "尚无已保存的工作区",
+    "saveCurrent": "将当前状态保存为工作区...",
+    "namePlaceholder": "工作区名称",
+    "save": "保存",
+    "delete": "删除工作区",
+    "paneSummary_one": "{{count}} 个窗格",
+    "paneSummary_other": "{{count}} 个窗格"
+  },
   "duplicates": {
     "addFolder": "+ 添加文件夹",
     "noFolders": "尚未选择文件夹。",
@@ -261,7 +299,8 @@
     "panesPrefix": "窗格：{{label}}",
     "layoutPrefix": "布局：{{label}}",
     "themePrefix": "主题：{{label}}",
-    "languagePrefix": "语言：{{label}}"
+    "languagePrefix": "语言：{{label}}",
+    "workspacePrefix": "工作区：{{label}}"
   },
   "setup": {
     "languageTitle": "选择语言",
