@@ -1,6 +1,6 @@
 {
   "common": {
-    "loading": "正在加载 G-Directory…"
+    "loading": "正在加载 GKS-Directory…"
   },
   "languages": {
     "dialogTitle": "下载更多语言",
@@ -231,7 +231,7 @@
     "copiesEach": "{{count}} 份副本 · 每份 {{size}} · 浪费 {{waste}}"
   },
   "errorBoundary": {
-    "title": "G-Directory 遇到意外错误",
+    "title": "GKS-Directory 遇到意外错误",
     "detail": "详细信息已写入日志文件。请使用“帮助 > 打开日志文件夹”查看，然后重启应用。",
     "reload": "重新加载"
   },
@@ -243,7 +243,7 @@
     "dontShowAgain": "不再显示",
     "steps": {
       "welcome": {
-        "title": "欢迎使用 G-Directory",
+        "title": "欢迎使用 GKS-Directory",
         "body": "一款多窗格文件管理器，内置重复文件查找器、压缩包浏览和文件夹对比功能。这个快速导览将在一两分钟内介绍核心功能。"
       },
       "panes": {
@@ -264,7 +264,7 @@
       },
       "compare": {
         "title": "一眼看出差异",
-        "body": "开启对比模式后，G-Directory 会高亮显示两个并排文件夹之间不同或缺失的文件——绿色表示唯一，琥珀色表示已更改。"
+        "body": "开启对比模式后，GKS-Directory 会高亮显示两个并排文件夹之间不同或缺失的文件——绿色表示唯一，琥珀色表示已更改。"
       },
       "customize": {
         "title": "打造专属于你的界面",

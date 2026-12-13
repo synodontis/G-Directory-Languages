@@ -1,6 +1,6 @@
 {
   "common": {
-    "loading": "Cargando G-Directory…"
+    "loading": "Cargando GKS-Directory…"
   },
   "languages": {
     "dialogTitle": "Descargar más idiomas",
@@ -231,7 +231,7 @@
     "copiesEach": "{{count}} copias · {{size}} cada una · desperdicia {{waste}}"
   },
   "errorBoundary": {
-    "title": "G-Directory encontró un error inesperado",
+    "title": "GKS-Directory encontró un error inesperado",
     "detail": "Los detalles se guardaron en el archivo de registro. Usa Ayuda > Abrir carpeta de registros para encontrarlo y luego reinicia la aplicación.",
     "reload": "Recargar"
   },
@@ -243,7 +243,7 @@
     "dontShowAgain": "No mostrar esto de nuevo",
     "steps": {
       "welcome": {
-        "title": "Bienvenido a G-Directory",
+        "title": "Bienvenido a GKS-Directory",
         "body": "Un administrador de archivos multipanel con buscador de duplicados integrado, exploración de archivos comprimidos y comparación de carpetas. Este recorrido rápido cubre lo esencial en uno o dos minutos."
       },
       "panes": {
@@ -264,7 +264,7 @@
       },
       "compare": {
         "title": "Detecta las diferencias",
-        "body": "Activa el modo Comparar y G-Directory resalta los archivos que difieren o faltan entre dos carpetas mostradas lado a lado: verde para único, ámbar para modificado."
+        "body": "Activa el modo Comparar y GKS-Directory resalta los archivos que difieren o faltan entre dos carpetas mostradas lado a lado: verde para único, ámbar para modificado."
       },
       "customize": {
         "title": "Personalízalo a tu gusto",
