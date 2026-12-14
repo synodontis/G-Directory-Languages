@@ -1,6 +1,6 @@
-# G-Directory Language Packs
+# GKS-Directory Language Packs
 
-Downloadable translation packs for [G-Directory](https://github.com/synodontis/GK-Software).
+Downloadable translation packs for [GKS-Directory](https://github.com/synodontis/GK-Software).
 The app itself ships with English and French built in; other languages are fetched from
 this repo on demand (View > Language > Download More Languages...) and cached locally.
 
